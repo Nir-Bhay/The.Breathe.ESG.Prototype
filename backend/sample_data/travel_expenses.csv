@@ -1,0 +1,6 @@
+Report Name,Employee Name,Expense Type,Transaction Date,Description,Amount,Quantity,Unit
+Q1 London Summit,John Doe,Airfare,2026-03-01,Flight London (LHR) to New York (JFK) Round-Trip Economy Class,850.00,1,Trip
+Q1 London Summit,John Doe,Hotel Stay,2026-03-02,Hotel stay 6 nights NYC Manhattan Hilton,1200.00,6,nights
+Q1 London Summit,John Doe,Taxi,2026-03-08,Taxi ride from JFK Airport to Hilton Hotel,65.00,28,miles
+Q1 Munich Sync,Alice Smith,Flight,2026-03-10,One-way flight FRA to MUC Business Class,350.00,1,Trip
+Q1 Munich Sync,Alice Smith,Car Rental,2026-03-11,Rental car from Munich Airport for local transit,180.00,120,km

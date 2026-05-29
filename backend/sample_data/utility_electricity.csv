@@ -1,0 +1,9 @@
+Utility Provider: British Gas
+Account Number: 98127391823
+Reporting Unit: UK-FAC-01
+Address: 12 Elm Road, London, UK
+
+Billing Period Start,Billing Period End,Usage,Unit,Type,Facility Code
+2026-01-15,2026-02-14,18000,kWh,Actual,UK-FAC-01
+2026-02-15,2026-03-14,16500,kWh,Estimated,UK-FAC-01
+2026-03-15,2026-04-14,45,MWh,Actual,US-FAC-02
